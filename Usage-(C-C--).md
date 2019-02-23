@@ -1,3 +1,4 @@
+## Usage in C/C++
 ### Table structure
 #### `tb_hash_table` structure:
 * `table->size` - table size, type: `unsigned int`.
