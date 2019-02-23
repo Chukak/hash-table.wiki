@@ -1,0 +1,5 @@
+* [Description](https://github.com/Chukak/hash-table/wiki/Hash-table)
+* [Installation](https://github.com/Chukak/hash-table/wiki/Installation)
+* [Usage in C/C++](https://github.com/Chukak/hash-table/wiki/Usage)
+* [Usage in Python](https://github.com/Chukak/hash-table/wiki/Usage-(Python))
+* [Additional](https://github.com/Chukak/hash-table/wiki/Additional)
