@@ -3,7 +3,7 @@
 #### `tb_hash_table` structure:
 * `table->size` - table size, type: `unsigned int`.
 * `table->count` - number of elements in the table, type: `unsigned int`.
-* `table->allocated` - number of bytes which was allocatef for the table. (size * 1.25)
+* `table->allocated` - number of bytes which was allocatef for the table. (size * 1.25 by default)
 * `table->empty` - the table is empty or not, type: `int`. Can be `1` or `0`.
 * `table->items` - the pointer on a chain of pointers. type `tb_hash_table_item **`.
 
