@@ -8,7 +8,7 @@
 * `table->items` - the pointer on a chain of pointers. type `tb_hash_table_item **`.
 
 #### `tb_hash_table_item` structure:
-* `item->key` - the name of the key, type: `chat *`
+* `item->key` - the name of the key, type: `char *`
 * `item->val` - the pointer to a value by key, type: `void *`
 
 ### Create table
